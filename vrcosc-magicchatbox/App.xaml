@@ -12,6 +12,7 @@
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary Source="/MagicChatbox;component/UI/Theme.xaml" />
+                <ResourceDictionary Source="/MagicChatbox;component/UI/ButtercupTheme.xaml" />
                 <ResourceDictionary Source="/MagicChatbox;component/UI/Resources/SharedConverters.xaml" />
             </ResourceDictionary.MergedDictionaries>
 
